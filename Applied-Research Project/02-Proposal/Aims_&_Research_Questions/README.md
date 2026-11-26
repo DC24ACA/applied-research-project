@@ -7,5 +7,5 @@ To what extent can Large Language Models autonomously investigate security incid
 ## Sub-questions
 1. How accurately do selected LLMs identify and reconstruct known malicious activity when compared with established ground truth?
 2. How completely do selected LLMs identify the actions and sequence contained within the established ground truth?
-3.	What proportion of conclusions made by selected LLMs are supported by the supplied Wazuh and Sysmon evidence?
+3. What proportion of conclusions made by selected LLMs are supported by the supplied Wazuh and Sysmon evidence?
 

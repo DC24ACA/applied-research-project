@@ -54,18 +54,15 @@
 
 ## November – Autonomous LLM Investigations
 
-* Complete autonomous investigations using the selected LLMs.
-* Provide each LLM with equivalent evidence and instructions.
-* Save all generated investigation reports.
-* Compare reports against independent ground truth.
+* Complete autonomous investigations using the selected LLMs. **3 done, 3 to go*
+* Provide each LLM with equivalent evidence and instructions. **3 done, 3 to go*
+* Save all generated investigation reports. **3 done, 3 to go*
+* Compare reports against independent ground truth. **3 done, 3 to go*
 * Evaluate: Accuracy
             Completeness
             Evidence support
-            Missed activity
-            Incorrect conclusions
-            Unsupported/hallucinated claims
-            Investigation time
-* Record and organise results.
+            Missed activity/Incorrect conclusions/Unsupported/hallucinated claims
+* Record and organise results.**3 done, 3 to go*
 * Update GitHub documentation.
 
 
