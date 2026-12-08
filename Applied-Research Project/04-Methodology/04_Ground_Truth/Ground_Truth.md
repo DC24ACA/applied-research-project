@@ -1,7 +1,7 @@
 # Ground Truth
 ## Ground Truth Purpose
 
-A ground truth will be created for each investigation scenario before the LLM investigation is evaluated. The ground truth will provide a record of what actually occurred during the scenario and will act as the reference point against which each LLM investigation is compared.
+A ground truth will be created for each investigation scenario before the LLM investigation is evaluated. Ground truth refers to a documented set of independently established findings relating to the activity observed within each investigation scenario. This includes the sequence of events, associated attack techniques, confirmed and unconfirmed outcomes and supporting security evidence, providing a reference point against which the LLM-generated investigations can be evaluated.
 
 ## Atomic Red Team Ground Truth
 
