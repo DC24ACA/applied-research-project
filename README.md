@@ -35,7 +35,7 @@ Individual paper notes, literature matrix, thematic analysis, research gap ident
 Research design, experimental methodology, prompt design, evaluation framework, metrics, ground truth and methodological limitations.
 
 ### 05 – Implementation
-Configuration of the experimental environment, including Wazuh, Sysmon, attack scenarios, scripts, datasets and supporting configurations.
+Configuration of the experimental environment, including Wazuh, Sysmon, investigation scenarios, scripts, datasets and supporting configurations.
 
 ### 06 – LLM Investigation
 Prompt engineering, model responses, investigation outputs, comparative analysis and supporting screenshots.
