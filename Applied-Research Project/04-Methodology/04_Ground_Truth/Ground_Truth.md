@@ -1,7 +1,7 @@
 # Ground Truth
 ## Ground Truth Purpose
 
-A ground truth will be created for each attack scenario before the LLM investigation is evaluated. The ground truth will provide a record of what actually occurred during the scenario and will act as the reference point against which each LLM investigation is compared.
+A ground truth will be created for each investigation scenario before the LLM investigation is evaluated. Ground truth refers to a documented set of independently established findings relating to the activity observed within each investigation scenario. This includes the sequence of events, associated attack techniques, confirmed and unconfirmed outcomes and supporting security evidence, providing a reference point against which the LLM-generated investigations can be evaluated.
 
 ## Atomic Red Team Ground Truth
 
@@ -13,7 +13,7 @@ For Windows APT scenarios, the ground truth will be created using the dataset do
 
 ## Ground Truth Structure
 
-Each ground truth will be created using the known actions within the attack scenario and the supporting security evidence. For Atomic Red Team scenarios, this will include the test executed, command or process used, relevant timestamps, resulting Sysmon events, Wazuh alerts and associated MITRE ATT&CK technique. For Windows APT scenarios, the ground truth will be based on the dataset documentation, manifest files and relevant telemetry showing the sequence of attacker activity.
+Each ground truth will be created using the known actions within the investigation scenario and the supporting security evidence. For Atomic Red Team scenarios, this will include the test executed, command or process used, relevant timestamps, resulting Sysmon events, Wazuh alerts and associated MITRE ATT&CK technique. For Windows APT scenarios, the ground truth will be based on the dataset documentation, manifest files and relevant telemetry showing the sequence of attacker activity.
 
 Each ground truth will then be divided into individual findings covering:
 

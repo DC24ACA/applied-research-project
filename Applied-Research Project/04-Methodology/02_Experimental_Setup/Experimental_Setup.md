@@ -18,8 +18,8 @@ Atomic Red Team was installed on the Windows VM to generate controlled and repea
 
 ## Windows APT Dataset
 
-The Windows APT dataset will be used to provide more complex, multi-stage attack scenarios. Relevant sections of the dataset will be selected using the available scenario information and manifest files. The associated security telemetry will then be extracted and prepared for analysis by the LLMs.
+The Windows APT dataset will be used to provide more complex, multi-stage investigation scenarios. Relevant sections of the dataset will be selected using the available scenario information and manifest files. The associated security telemetry will then be extracted and prepared for analysis by the LLMs.
 
 ## Evidence Collection
 
-Evidence used during each investigation will consist primarily of Sysmon endpoint telemetry and Wazuh alerts. Relevant evidence will be collected for the time period associated with each attack scenario and prepared before being provided to the LLMs. Only information required to support the investigation will be retained, helping to keep the evidence consistent and manageable across each model.
+Evidence used during each investigation will consist primarily of Sysmon endpoint telemetry and Wazuh alerts. Relevant evidence will be collected for the time period associated with each investigation scenario and prepared before being provided to the LLMs. Only information required to support the investigation will be retained, helping to keep the evidence consistent and manageable across each model.

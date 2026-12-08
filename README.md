@@ -18,8 +18,7 @@ The repository is maintained throughout the project to document the evolution of
 
 The aim of this research is to investigate the extent to which large language models (LLMs) can autonomously interpret security alerts and endpoint telemetry to produce accurate, complete and evidence-supported incident investigations within a simulated Security Operations Centre (SOC).
 
-The project will utilise Wazuh and Sysmon to generate endpoint security evidence from controlled cyber attack scenarios. Multiple large language models will be evaluated using identical evidence and compared against independently established ground truth to assess their suitability for autonomous incident investigation.
-
+The project utilises Wazuh alerts and Sysmon endpoint telemetry obtained from controlled Atomic Red Team attack scenarios and selected investigation scenarios from the publicly available Windows APT dataset. Multiple Large Language Models are evaluated using identical evidence and compared against independently established ground truth to assess their suitability for autonomous security incident investigation.
 
 ## Repository Structure
 
@@ -36,7 +35,7 @@ Individual paper notes, literature matrix, thematic analysis, research gap ident
 Research design, experimental methodology, prompt design, evaluation framework, metrics, ground truth and methodological limitations.
 
 ### 05 – Implementation
-Configuration of the experimental environment, including Wazuh, Sysmon, attack scenarios, scripts, datasets and supporting configurations.
+Configuration of the experimental environment, including Wazuh, Sysmon, investigation scenarios, scripts, datasets and supporting configurations.
 
 ### 06 – LLM Investigation
 Prompt engineering, model responses, investigation outputs, comparative analysis and supporting screenshots.

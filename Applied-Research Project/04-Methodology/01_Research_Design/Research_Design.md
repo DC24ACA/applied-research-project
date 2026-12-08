@@ -10,11 +10,11 @@ Each selected LLM investigates the same security scenarios under controlled cond
 
 ## Controlled Variables
 
-To ensure a fair comparison, the attack scenario, evidence, prompt, investigation instructions, report structure, ground truth and scoring framework remain consistent across the models. No additional human guidance, correction or follow-up instructions are provided once an investigation begins.
+To ensure a fair comparison, the investigation scenario, evidence, prompt, investigation instructions, report structure, ground truth and scoring framework remain consistent across the models. No additional human guidance, correction or follow-up instructions are provided once an investigation begins.
 
-## Attack Scenario Selection
+## Investigation Scenario Selection
 
-Attack scenarios include controlled Atomic Red Team tests and more complex investigation windows selected from the publicly available Windows APT dataset.
+Investigation scenarios include controlled Atomic Red Team tests and more complex investigation windows selected from the publicly available Windows APT dataset.Throughout this project, investigation scenarios refer collectively to the controlled Atomic Red Team attack scenarios and the selected Windows APT investigation windows. This distinction reflects the difference between researcher-generated attack activity and previously recorded security activity selected from an existing dataset.
 
 ### Atomic Red Team Attack Selection
 
