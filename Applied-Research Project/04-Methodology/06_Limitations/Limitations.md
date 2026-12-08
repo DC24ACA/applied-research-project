@@ -20,7 +20,7 @@ The Atomic Red Team scenarios are carried out within a controlled virtual lab an
 
 ## Dataset Limitations
 
-The Windows APT dataset represents previously captured attack activity rather than live incidents generated within the project environment. The available telemetry and attack scenarios are therefore limited to the information contained within the dataset.
+The Windows APT dataset represents previously captured attack activity rather than live incidents generated within the project environment. The available telemetry and investigation scenarios are therefore limited to the information contained within the dataset.
 
 ## Evidence Selection
 
@@ -28,7 +28,7 @@ Only selected Wazuh alerts and Sysmon telemetry relevant to each investigation w
 
 ## Scope of the Evaluation
 
-The project evaluates LLM performance across a limited number of selected attack scenarios. The findings therefore cannot be assumed to represent LLM performance across every type of cybersecurity incident or SOC environment.
+The project evaluates LLM performance across a limited number of selected investigation scenarios. The findings therefore cannot be assumed to represent LLM performance across every type of cybersecurity incident or SOC environment.
 
 ## No Human Analyst Comparison
 
