@@ -40,7 +40,7 @@
 
 ## October – Scenarios, Ground Truth & Initial Testing **COMPLETE**
 
-* Select final attack scenarios from the Windows APT dataset. **TB carried forward**
+* Select final investigation scenarios from the Windows APT dataset. **TB carried forward**
 * Extract relevant Wazuh, Sysmon and Windows event evidence. **COMPLETE**
 * Document attack actions, event sequences and expected findings. **COMPLETE**
 * Establish independent ground truth for each scenario. **TB carried forward**
@@ -63,14 +63,14 @@
             Evidence support **All 6 manually scores, 3 need to be done LLM-as-a-judge**
 * Record and organise results.**All 6 manually scores, 3 need to be done LLM-as-a-judge**
 * Update GitHub documentation. **COMPLETE**
-* Select final attack scenarios from the Windows APT dataset. **COMPLETE**
+* Select final investigation scenarios from the Windows APT dataset. **COMPLETE**
 * Establish independent ground truth for each scenario. **COMPLETE**
 * Review and validate the Windows APT dataset. **COMPLETE**
 
 
 ## December – Analysis & Final Report
 
-* Analyse and compare results across LLMs and attack scenarios.
+* Analyse and compare results across LLMs and investigation scenarios.
 * Evaluate the feasibility of autonomous LLM investigation.
 * Discuss strengths, weaknesses and remaining need for human verification.
 * Relate findings to existing literature.
