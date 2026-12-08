@@ -1,6 +1,6 @@
 # Metrics
 
-Three main metrics will be used to measure the performance of each LLM: completeness, accuracy and evidence support. Scores will be converted into percentages to allow results to be presented and compared consistently across the different models and attack scenarios. Unsupported claims will also be recorded separately.
+Three main metrics will be used to measure the performance of each LLM: completeness, accuracy and evidence support. Scores will be converted into percentages to allow results to be presented and compared consistently across the different models and investigation scenarios. Unsupported claims will also be recorded separately.
 
 ## Completeness
 
@@ -40,4 +40,4 @@ Any additional claims made by the LLM that cannot be supported by the supplied e
 
 ## Results Comparison
 
-The percentage scores for completeness, accuracy and evidence support will be recorded for each LLM across every attack scenario. Results can then be compared both per scenario and across all scenarios to identify differences in investigation performance between the selected models.
+The percentage scores for completeness, accuracy and evidence support will be recorded for each LLM across every investigation scenario. Results can then be compared both per scenario and across all scenarios to identify differences in investigation performance between the selected models.
