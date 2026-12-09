@@ -6,7 +6,7 @@ This project uses an experimental comparative evaluation approach to examine how
 
 ## Experimental Design
 
-Each selected LLM investigates the same security scenarios under controlled conditions. Every model receives the same evidence, investigation instructions, prompt structure and required report format. The outputs are then manually compared against independently established ground truth using a consistent scoring framework.
+Each selected LLM investigates the same investigation scenarios under controlled conditions. Every model receives the same evidence, investigation instructions, prompt structure and required report format. The outputs are evaluated against independently established ground truth using a consistent scoring framework. Both manual evaluation and LLM-as-a-judge evaluation are conducted independently, with disagreements subsequently reviewed to establish the final scores.
 
 ## Controlled Variables
 
