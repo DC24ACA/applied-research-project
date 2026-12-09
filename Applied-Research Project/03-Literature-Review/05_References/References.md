@@ -12,6 +12,8 @@ Bansal, S., Bhariya, O.P., Sharma, D., Battu, D., Shamila, M. and Monika, S. (20
 
 Cadet, X., Singh, A.V., Mamania, H., Koh, E., Fitts, A., Van Bruggen, D., Boboila, S., Chin, P. and Oprea, A. (2026). Retrieval-Augmented LLMs for Security Incident Analysis. *Proceedings of the ACM Conference on AI and Agentic Systems*, pp. 103–123. doi: 10.1145/3786335.3813136.
 
+Creative Commons (n.d.). Attribution 4.0 International (CC BY 4.0). Available at: https://creativecommons.org/licenses/by/4.0/ (Accessed: 9 December 2026).
+
 Eilertsen, E., Mavroeidis, V. and Grov, G. (2025). Towards Agentic Investigation of Security Alerts. *2025 IEEE International Conference on Big Data (BigData)*, pp. 7793–7802. doi: 10.1109/BigData66926.2025.11402161.
 
 Galadima, H.S., Doherty, C. and Brennan, R. (2024). Towards LLM-Based Synthetic Dataset Generation of Cyber Incident Response Process Logs. *2024 Cyber Research Conference – Ireland (Cyber-RCI)*, pp. 1–4. doi: 10.1109/Cyber-RCI60769.2024.10939563.
@@ -23,6 +25,8 @@ Janardhana, D.R., Tejas, M., Rayala, V. and Kanchan, J. (2025). Adaptive Securit
 Joy, A., Chandane, M. and Kazi, F. (2024). An Investigative Evaluation of Open Source Intrusion Detection Systems for Operational Technology Networks Using MITRE ICS Attack Simulation on a Thermal Power Plant Test Bed. *2024 IEEE 21st India Council International Conference (INDICON)*. doi: 10.1109/INDICON63790.2024.10958514.
 
 Kramer, D., Rosique, L., Narotam, A., Bursztein, E., Kelley, P.G., Thomas, K. and Woodruff, A. (2025). Integrating Large Language Models into Security Incident Response. *Twenty-First Symposium on Usable Privacy and Security (SOUPS 2025)*, pp. 133–148.
+
+Mozaffari, M., Yazdinejad, A. and Dehghantanha, A. (2026). Windows-APT 2025: A Dataset for APT-Inspired Attack Scenarios on Windows Systems. Mendeley Data, Version 4. doi: 10.17632/b8fmtzvpy8.4.
 
 Okuma, M., Watarai, K., Okada, S. and Mitsunaga, T. (2023). Automated Mapping Method for Sysmon Logs to ATT&CK Techniques by Leveraging Atomic Red Team. *2023 6th International Conference on Signal Processing and Information Security (ICSPIS)*, pp. 104–109. doi: 10.1109/ICSPIS60075.2023.10343783.
 
@@ -41,6 +45,8 @@ Suhendi, M.R.A., Alfarizi, A.A., Sukmandhani, A.A. and Prabowo, Y.D. (2023). Net
 Tarace, D., Lai, P., Dang, K. and Tatar, U. (2025). AI-Powered Assessment of Wazuh for Obfuscated Threat Detection. *2025 IEEE Systems and Information Engineering Design Symposium (SIEDS)*, pp. 336–341. doi: 10.1109/SIEDS65500.2025.11021218.
 
 Tariq, S., Chhetri, M.B., Nepal, S. and Paris, C. (2025). Alert Fatigue in Security Operations Centres: Research Challenges and Opportunities. *ACM Computing Surveys*, 57(9), Article 224, pp. 1–38. doi: 10.1145/3723158.
+
+University of Hertfordshire (2026). Ethics Approval. Available at: https://ask.herts.ac.uk/ethics-approval (Accessed: 9 December 2026).
 
 Vajpayee, P., Karuppiah, C. and Hossain, G. (2024). Chat GPT and Cyber Risks: Need of Custom Large Language Models (LLMs). *2024 IEEE 3rd International Conference on Data, Decision and Systems (ICDDS)*, pp. 1–4. doi: 10.1109/ICDDS62937.2024.10910783.
 
