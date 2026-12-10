@@ -1,0 +1,98 @@
+index=wazuh source="*02_Scenario_Blanks_Removed.csv"
+| stats count
+
+
+index=wazuh source="*02_Scenario_Blanks_Removed.csv"
+| stats count by _source.data.win.system.eventID _source.data.win.system.channel
+| sort - count
+
+
+index=wazuh source="*02_Scenario_Blanks_Removed.csv"
+| search _source.data.win.system.eventID="1"
+| table _source.data.win.system.systemTime
+        _source.data.win.system.eventRecordID
+        _source.data.win.eventdata.processId
+        _source.data.win.eventdata.parentProcessId
+        _source.data.win.eventdata.processGuid
+        _source.data.win.eventdata.parentProcessGuid
+        _source.data.win.eventdata.parentImage
+        _source.data.win.eventdata.image
+        _source.data.win.eventdata.commandLine
+        _source.data.win.eventdata.parentCommandLine
+| sort 0 _source.data.win.system.systemTime
+
+
+index=wazuh source="*02_Scenario_Blanks_Removed.csv"
+| search _source.data.win.system.eventID="1"
+| stats count by _source.data.win.eventdata.parentImage
+                 _source.data.win.eventdata.parentProcessId
+                 _source.data.win.eventdata.parentProcessGuid
+                 _source.data.win.eventdata.image
+| sort - count
+
+
+index=wazuh source="*02_Scenario_Blanks_Removed.csv"
+| search _source.data.win.system.eventID="1"
+| stats count by _source.data.win.system.computer
+                 _source.agent.name
+                 _source.agent.ip
+                 _source.data.win.eventdata.user
+                 _source.data.win.eventdata.integrityLevel
+                 _source.data.win.eventdata.logonId
+                 _source.data.win.eventdata.terminalSessionId
+
+
+index=wazuh source="*02_Scenario_Blanks_Removed.csv"
+| search _source.data.win.system.eventID="11"
+| table _source.data.win.system.systemTime
+        _source.data.win.system.eventRecordID
+        _source.data.win.eventdata.processId
+        _source.data.win.eventdata.processGuid
+        _source.data.win.eventdata.image
+        _source.data.win.eventdata.targetFilename
+        _source.data.win.eventdata.creationUtcTime
+        _source.rule.id
+| sort 0 _source.data.win.system.systemTime
+
+
+index=wazuh source="*02_Scenario_Blanks_Removed.csv"
+| stats count by _source.rule.id
+                 _source.rule.level
+                 _source.rule.description
+| sort - count
+
+
+index=wazuh source="*02_Scenario_Blanks_Removed.csv"
+| stats count by _source.rule.id
+                 _source.rule.mitre.id
+                 _source.rule.mitre.technique
+| sort - count
+
+
+index=wazuh source="*02_Scenario_Blanks_Removed.csv"
+| search _source.rule.id IN ("92213","92041","92032","92021")
+| table _source.data.win.system.systemTime
+        _source.data.win.system.eventRecordID
+        _source.rule.id
+        _source.rule.level
+        _source.rule.description
+        _source.rule.mitre.id
+        _source.data.win.eventdata.image
+        _source.data.win.eventdata.commandLine
+        _source.data.win.eventdata.targetFilename
+| sort 0 _source.data.win.system.systemTime
+
+
+index=wazuh source="*02_Scenario_Blanks_Removed.csv"
+| table _source.data.win.system.systemTime
+        _source.@timestamp
+        _source.data.win.system.eventRecordID
+        _source.data.win.system.eventID
+        _source.rule.id
+        _source.rule.description
+        _source.data.win.eventdata.processId
+        _source.data.win.eventdata.parentProcessId
+        _source.data.win.eventdata.image
+        _source.data.win.eventdata.commandLine
+        _source.data.win.eventdata.targetFilename
+| sort 0 _source.data.win.system.systemTime

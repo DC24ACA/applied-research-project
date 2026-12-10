@@ -1,0 +1,153 @@
+
+index=main source="*03_Scenario_Blanks_Removed*.csv"
+| stats count
+
+
+
+index=main source="*03_Scenario_Blanks_Removed*.csv"
+| eval event_id=if(isnull('_source.data.win.system.eventID') OR trim('_source.data.win.system.eventID')="", "Non-Windows record", '_source.data.win.system.eventID')
+| eval channel=if(isnull('_source.data.win.system.channel') OR trim('_source.data.win.system.channel')="", "N/A", '_source.data.win.system.channel')
+| stats count by event_id channel
+| sort - count
+
+
+
+index=main source="*03_Scenario_Blanks_Removed*.csv"
+| search _source.data.win.system.eventID="1"
+| table _source.data.win.system.systemTime
+        _source.data.win.system.eventRecordID
+        _source.data.win.system.eventID
+        _source.data.win.system.computer
+        _source.@timestamp
+        _source.agent.name
+        _source.agent.id
+        _source.agent.ip
+        _source.data.win.eventdata.image
+        _source.data.win.eventdata.originalFileName
+        _source.data.win.eventdata.processId
+        _source.data.win.eventdata.processGuid
+        _source.data.win.eventdata.commandLine
+        _source.data.win.eventdata.parentImage
+        _source.data.win.eventdata.parentProcessId
+        _source.data.win.eventdata.parentProcessGuid
+        _source.data.win.eventdata.parentCommandLine
+        _source.data.win.eventdata.user
+        _source.data.win.eventdata.integrityLevel
+        _source.data.win.eventdata.terminalSessionId
+        _source.data.win.eventdata.logonId
+        _source.data.win.eventdata.hashes
+        _source.data.win.eventdata.ruleName
+        _source.rule.id
+        _source.rule.level
+        _source.rule.description
+        _source.rule.mitre.id
+| sort 0 _source.data.win.system.systemTime
+
+
+
+index=main source="*03_Scenario_Blanks_Removed*.csv"
+| search _source.data.win.system.eventID="11"
+| table _source.data.win.system.systemTime
+        _source.data.win.system.eventRecordID
+        _source.data.win.system.eventID
+        _source.data.win.system.computer
+        _source.@timestamp
+        _source.data.win.eventdata.image
+        _source.data.win.eventdata.processId
+        _source.data.win.eventdata.processGuid
+        _source.data.win.eventdata.targetFilename
+        _source.data.win.eventdata.creationUtcTime
+        _source.data.win.eventdata.user
+        _source.data.win.eventdata.ruleName
+        _source.rule.id
+        _source.rule.level
+        _source.rule.description
+        _source.rule.mitre.id
+| sort 0 _source.data.win.system.systemTime
+
+
+
+index=main source="*03_Scenario_Blanks_Removed*.csv"
+| search _source.data.win.system.eventID IN ("7","10","4624","1000","1001","1014")
+| table _source.data.win.system.systemTime
+        _source.data.win.system.eventRecordID
+        _source.data.win.system.eventID
+        _source.data.win.system.computer
+        _source.@timestamp
+        _source.data.win.eventdata.image
+        _source.data.win.eventdata.processId
+        _source.data.win.eventdata.processGuid
+        _source.data.win.eventdata.user
+        _source.data.win.eventdata.imageLoaded
+        _source.data.win.eventdata.originalFileName
+        _source.data.win.eventdata.signed
+        _source.data.win.eventdata.signature
+        _source.data.win.eventdata.signatureStatus
+        _source.data.win.eventdata.sourceImage
+        _source.data.win.eventdata.sourceProcessId
+        _source.data.win.eventdata.sourceProcessGUID
+        _source.data.win.eventdata.targetImage
+        _source.data.win.eventdata.targetProcessId
+        _source.data.win.eventdata.targetProcessGUID
+        _source.data.win.eventdata.grantedAccess
+        _source.data.win.eventdata.targetUserName
+        _source.data.win.eventdata.logonType
+        _source.data.win.eventdata.processName
+        _source.data.win.system.message
+        _source.rule.id
+        _source.rule.level
+        _source.rule.description
+        _source.rule.mitre.id
+| sort 0 _source.data.win.system.systemTime
+
+
+
+index=main source="*03_Scenario_Blanks_Removed*.csv"
+| search (_source.syscheck.event IN ("added","modified") OR _source.rule.id IN ("19004","19012"))
+| table _source.@timestamp
+        _source.syscheck.event
+        _source.syscheck.path
+        _source.syscheck.value_name
+        _source.syscheck.value_type
+        _source.syscheck.changed_attributes
+        _source.syscheck.sha256_before
+        _source.syscheck.sha256_after
+        _source.data.sca.type
+        _source.data.sca.check.id
+        _source.data.sca.check.title
+        _source.data.sca.check.result
+        _source.data.sca.check.previous_result
+        _source.data.sca.score
+        _source.rule.id
+        _source.rule.level
+        _source.rule.description
+        _source.rule.mitre.id
+| sort 0 _source.@timestamp
+
+
+
+index=main source="*03_Scenario_Blanks_Removed*.csv"
+| stats count values(_source.rule.mitre.id) AS MITRE_ID values(_source.rule.mitre.technique) AS MITRE_Technique by _source.rule.id _source.rule.level _source.rule.description
+| sort - count
+
+
+
+index=main source="*03_Scenario_Blanks_Removed*.csv"
+| table _source.data.win.system.systemTime
+        _source.data.win.system.eventRecordID
+        _source.data.win.system.eventID
+        _source.data.win.system.computer
+        _source.@timestamp
+        _source.data.win.eventdata.image
+        _source.data.win.eventdata.parentImage
+        _source.data.win.eventdata.processId
+        _source.data.win.eventdata.parentProcessId
+        _source.data.win.eventdata.commandLine
+        _source.data.win.eventdata.targetFilename
+        _source.syscheck.path
+        _source.syscheck.event
+        _source.rule.id
+        _source.rule.level
+        _source.rule.description
+        _source.rule.mitre.id
+| sort 0 _source.@timestamp

@@ -1,0 +1,85 @@
+
+index=main source="*01_Scenario_Blanks_Removed.csv"
+| stats count
+
+
+
+index=main source="*01_Scenario_Blanks_Removed.csv"
+| stats count by _source.data.win.system.eventID
+                 _source.data.win.system.channel
+                 _source.rule.id
+                 _source.rule.level
+                 _source.rule.description
+                 _source.rule.mitre.id
+| sort - count
+
+
+
+index=main source="*01_Scenario_Blanks_Removed.csv"
+| search _source.data.win.system.eventID IN ("104","1102")
+| table _source.data.win.system.systemTime
+        _source.data.win.system.eventID
+        _source.data.win.system.eventRecordID
+        _source.data.win.system.computer
+        _source.data.win.logFileCleared.channel
+        _source.data.win.logFileCleared.subjectUserName
+        _source.data.win.eventdata.subjectUserName
+        _source.data.win.eventdata.subjectLogonId
+        _source.data.win.system.message
+        _source.rule.id
+| sort 0 _source.data.win.system.systemTime
+
+
+
+index=main source="*01_Scenario_Blanks_Removed.csv"
+| search _source.data.win.system.eventID="1"
+| table _source.data.win.system.systemTime
+        _source.data.win.system.eventRecordID
+        _source.data.win.system.computer
+        _source.data.win.eventdata.image
+        _source.data.win.eventdata.processId
+        _source.data.win.eventdata.processGuid
+        _source.data.win.eventdata.commandLine
+        _source.data.win.eventdata.parentImage
+        _source.data.win.eventdata.parentProcessId
+        _source.data.win.eventdata.parentProcessGuid
+        _source.data.win.eventdata.parentCommandLine
+        _source.data.win.eventdata.user
+        _source.data.win.eventdata.integrityLevel
+        _source.data.win.eventdata.terminalSessionId
+        _source.data.win.eventdata.logonId
+        _source.rule.id
+        _source.rule.mitre.id
+| sort 0 _source.data.win.system.systemTime
+
+
+
+index=main source="*01_Scenario_Blanks_Removed.csv"
+| search _source.data.win.system.eventID="11"
+| table _source.data.win.system.systemTime
+        _source.data.win.system.eventRecordID
+        _source.data.win.eventdata.image
+        _source.data.win.eventdata.processId
+        _source.data.win.eventdata.processGuid
+        _source.data.win.eventdata.targetFilename
+        _source.rule.id
+        _source.rule.level
+        _source.rule.mitre.id
+| sort 0 _source.data.win.system.systemTime
+
+
+
+index=main source="*01_Scenario_Blanks_Removed.csv"
+| search _source.data.win.system.eventID="4624"
+| table _source.data.win.system.systemTime
+        _source.data.win.system.eventRecordID
+        _source.data.win.eventdata.subjectUserName
+        _source.data.win.eventdata.targetUserName
+        _source.data.win.eventdata.targetDomainName
+        _source.data.win.eventdata.logonType
+        _source.data.win.eventdata.processName
+        _source.data.win.system.message
+        _source.rule.id
+        _source.rule.mitre.id
+| sort 0 _source.data.win.system.systemTime
+
