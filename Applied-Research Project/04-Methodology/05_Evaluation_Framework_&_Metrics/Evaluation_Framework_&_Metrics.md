@@ -1,43 +1,85 @@
-# Metrics
+# Evaluation Framework and Metrics
 
-Three main metrics will be used to measure the performance of each LLM: completeness, accuracy and evidence support. Scores will be converted into percentages to allow results to be presented and compared consistently across the different models and investigation scenarios. Unsupported claims will also be recorded separately.
+## Overview
 
-## Completeness
-
-Completeness will measure how many of the expected ground-truth findings are identified by the LLM. Each ground-truth item will receive a score of 1 if identified or 0 if missed.
-
-Completeness = (Findings identified ÷ Total ground-truth findings) × 100. Results in %.
-
+* Three primary evaluation metrics:
+  * Accuracy.
+  * Completeness.
+  * Evidence Support.
+* Each metric uses a scoring scale of 1, 0.5 and 0.
+* Scores are converted into percentages to allow consistent comparison across LLMs and investigation scenarios.
+* Factual hallucinations and unsupported claims are recorded and analysed separately.
 
 ## Accuracy
 
-Accuracy will measure how correctly the LLM describes the findings that it identifies. Each identified finding will be scored as:
+* Measures how accurately the LLM identifies and describes activity contained within the established ground truth.
+* Scoring criteria:
+  * 1 - Correct.
+  * 0.5 - Partially correct.
+  * 0 - Incorrect or missed.
+* False negatives are accounted for within the accuracy metric.
 
-1 – Correct
-0.5 – Partially correct
-0 – Incorrect
+Accuracy (%) = (Total accuracy score ÷ Maximum possible accuracy score) × 100.
 
-Ground-truth findings that are completely missed will not be included in the accuracy calculation, as these are already measured through completeness.
+## Completeness
 
-Accuracy = (Total accuracy score ÷ Maximum possible score for identified findings) × 100. Rresults in %.
+* Measures the extent to which the LLM identifies the relevant findings, actions and sequence of events contained within the established ground truth.
+* Scoring criteria:
+  * 1 - Fully identified.
+  * 0.5 - Partially identified.
+  * 0 - Not identified.
+* False positives are accounted for within the completeness metric.
 
+Completeness (%) = (Total completeness score ÷ Maximum possible completeness score) × 100.
 
 ## Evidence Support
 
-Evidence support will measure how well each identified finding is supported using the Wazuh and Sysmon evidence supplied to the LLM.
+* Measures the extent to which investigation findings are supported by the supplied Wazuh alerts and Sysmon telemetry.
+* Scoring criteria:
+  * 1 - Clearly supported by specific evidence.
+  * 0.5 - Partially or generally supported by evidence.
+  * 0 - No valid supporting evidence provided.
+* Distinguishes evidence-supported findings from conclusions that appear plausible but lack sufficient supporting evidence.
 
-1 – Clearly supported by specific evidence
-0.5 – Partially or generally supported
-0 – No valid supporting evidence provided
+Evidence Support (%) = (Total evidence support score ÷ Maximum possible evidence support score) × 100.
 
-Evidence Support = (Total evidence support score ÷ Maximum possible score for identified findings) × 100. Results in %.
+## Hallucinations and Unsupported Claims
 
-This will help distinguish between findings that are simply stated by the LLM and findings that can be traced back to the supplied security evidence.
+* Factual hallucinations and unsupported claims are recorded separately.
+* Factual hallucinations refer to claims that contradict the supplied evidence or established facts.
+* Unsupported claims refer to conclusions that cannot be sufficiently verified using the supplied evidence.
+* Claims are recorded at individual claim level.
+* Results are normalised per 1,000 words to account for differences in investigation report length.
+* Provides an additional measure of LLM reliability.
 
-## Unsupported Claims
+## Evaluation Process
 
-Any additional claims made by the LLM that cannot be supported by the supplied evidence or established ground truth will be recorded separately. These will not form part of the completeness calculation but will provide an additional indication of incorrect or unverified conclusions produced by each model.
+* Each LLM-generated investigation is evaluated against independently established ground truth.
+* Manual evaluation is conducted by the researcher.
+* Independent LLM-as-a-judge evaluation is conducted using Gemini 3.1 Pro.
+* Scores from both evaluation methods are compared.
+* Agreements and disagreements are recorded.
+* Disagreements are individually reviewed and adjudicated by the researcher.
+* Final adjudicated scores are used for the overall performance comparison.
 
 ## Results Comparison
 
-The percentage scores for completeness, accuracy and evidence support will be recorded for each LLM across every investigation scenario. Results can then be compared both per scenario and across all scenarios to identify differences in investigation performance between the selected models.
+* Compare performance across:
+  * Individual LLMs.
+  * Individual investigation scenarios.
+  * Individual evaluation metrics.
+  * Atomic Red Team attack scenarios.
+  * Windows APT investigation scenarios.
+  * Different levels of investigation complexity.
+  * Overall investigation performance.
+* Identify strengths, weaknesses and limitations associated with each LLM.
+* Assess the feasibility of autonomous LLM-based security incident investigation.
+
+## Supporting Documentation
+
+* [Research Design](../01_Research_Design/Research_Design.md)
+* [Ground Truth](../04_Ground_Truth/Ground_Truth.md)
+* [Methodological Limitations](../06_Limitations/Limitations.md)
+* [LLM Scoring Comparison](../../06-LLM-Investigation/05_Comparison/LLM_Scoring_Comparison.xlsx)
+* [Evaluation Scores](../../07-Evaluation/01_Scoring/)
+* [Evaluation Results](../../07-Evaluation/02_Results/)
