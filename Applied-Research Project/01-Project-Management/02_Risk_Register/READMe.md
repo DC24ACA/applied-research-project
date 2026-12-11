@@ -104,8 +104,8 @@ The register was compiled retrospectively using project documentation, pilot tes
 * Risk: The original scoring framework may not adequately account for missed activity or incorrectly identified activity, resulting in misleading evaluation scores.
 * Mitigation:
   * Review the scoring framework following preliminary evaluation.
-  * Incorporate false-negative penalties within accuracy.
-  * Incorporate false-positive penalties within completeness.
+  * Incorporate false-negative penalties (missed findings) within completeness.
+  * Incorporate false-positive penalties (incorrect findings or claims) within accuracy.
   * Apply the revised scoring framework consistently across all investigations.
 * Status: Mitigated.
 
