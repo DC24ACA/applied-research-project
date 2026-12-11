@@ -57,11 +57,11 @@
 * Complete autonomous investigations using the selected LLMs. **COMPLETE**
 * Provide each LLM with equivalent evidence and instructions. **COMPLETE**
 * Save all generated investigation reports. **COMPLETE**
-* Compare reports against independent ground truth. **All 6 manually scores, 3 need to be done LLM-as-a-judge**
-* Evaluate: Accuracy (Including False Positives) **All 6 manually scores, 3 need to be done LLM-as-a-judge**
-            Completeness (Including Falase Negatives) **All 6 manually scores, 3 need to be done LLM-as-a-judge**
-            Evidence support **All 6 manually scores, 3 need to be done LLM-as-a-judge**
-* Record and organise results.**All 6 manually scores, 3 need to be done LLM-as-a-judge**
+* Compare reports against independent ground truth. **COMPLETE**
+* Evaluate: Accuracy (Including False Positives) **COMPLETE**
+            Completeness (Including Falase Negatives) **COMPLETE**
+            Evidence support **COMPLETE**
+* Record and organise results.**COMPLETE**
 * Update GitHub documentation. **COMPLETE**
 * Select final investigation scenarios from the Windows APT dataset. **COMPLETE**
 * Establish independent ground truth for each scenario. **COMPLETE**
